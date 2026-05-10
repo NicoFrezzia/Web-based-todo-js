@@ -1,0 +1,29 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.todo-box {
+    max-width: 700px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.task-buttons button {
+    margin-left: 5px;
+    margin-top: 5px;
+}
+
+#message {
+    min-height: 24px;
+}
+
+.list-group-item ul {
+    margin-top: 10px;
+}
+
+.list-group-item {
+    word-wrap: break-word;
+}
