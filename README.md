@@ -6,7 +6,7 @@ The software I wrote is a web-based to-do list application. It allows users to a
 
 My purpose for writing this software was to strengthen my understanding of JavaScript syntax and logic in a practical way. Through this project, I was able to practice variables, strings, conditionals, functions, arrays, array methods, event handling, recursion, and exception handling. I also learned more about how JavaScript can be used to make web pages interactive and user friendly.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/FCg-OPBeM1I)
 
 # Development Environment
 
