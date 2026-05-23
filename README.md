@@ -4,7 +4,20 @@ For this project, I wanted to improve my understanding of JavaScript by building
 
 The software I wrote is a web-based to-do list application. It allows users to add tasks, mark tasks as completed, delete tasks, and create subtasks. The program updates the page immediately when the user interacts with it, which helped me practice working with the DOM, event listeners, arrays, functions, and objects. I also added recursion by allowing subtasks to be displayed inside main tasks, and I added error handling by throwing and catching errors when the user tries to submit invalid input.
 
+
 My purpose for writing this software was to strengthen my understanding of JavaScript syntax and logic in a practical way. Through this project, I was able to practice variables, strings, conditionals, functions, arrays, array methods, event handling, recursion, and exception handling. I also learned more about how JavaScript can be used to make web pages interactive and user friendly.
+
+# How to Run the Program
+
+To run this program, open the project folder and open the `index.html` file in a web browser. Another option is to open the folder in Visual Studio Code and run the project with the Live Server extension.
+
+Once the page is open, type a task into the input box and click **Add Task**. You can also press Enter to add the task. After a task appears, you can mark it as complete, delete it, or add a subtask.
+
+# How the Code Works
+
+The `index.html` file creates the structure of the page. It includes the title, the input box, the Add Task button, the message area, and the empty task list where JavaScript adds the tasks.
+
+The `script.js` file contains the main JavaScript logic. It stores tasks in an array, adds new tasks, displays tasks on the screen, marks tasks as complete, deletes tasks, and handles subtasks. The project also uses recursion to work with subtasks and uses `try`, `catch`, and `throw new Error()` for error handling.
 
 [Software Demo Video](https://youtu.be/FCg-OPBeM1I)
 
@@ -23,7 +36,6 @@ The main programming language used in this project was JavaScript. I also used H
 
 # Future Work
 
-- Save tasks and subtasks using localStorage so they remain after refreshing the page
 - Add filter buttons to show all tasks, completed tasks, or incomplete tasks
 - Improve the design to make the app look more polished
 - Add a due date or priority level for each task
